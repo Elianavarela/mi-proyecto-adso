@@ -12,6 +12,9 @@ import { config } from './environment.js';
 
 const { Pool } = pg;
 
+mongoose.set('sanitizeFilter', true);
+mongoose.set('strictQuery', true);
+
 // 1. Singleton pg.Pool (PostgreSQL): se crea UNA sola vez y se reutiliza en toda la app
 export const pool = new Pool(config.postgres);
 
@@ -96,3 +99,5 @@ export async function disconnectDatabases() {
 }
 
 export { mongoose };
+
+
