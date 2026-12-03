@@ -1,0 +1,19 @@
+meta {
+  name: 10 · Cambiar tipo
+  type: http
+  seq: 10
+}
+
+patch {
+  url: {{BaseUrl}}/api/dev/content/{{contentId}}
+  body: json
+  auth: inherit
+}
+
+body:json {
+  { "type": "banner" }
+}
+
+settings {
+  encodeUrl: true
+}

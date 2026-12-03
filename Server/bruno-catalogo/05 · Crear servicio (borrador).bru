@@ -1,0 +1,42 @@
+meta {
+  name: 05 · Crear servicio (borrador)
+  type: http
+  seq: 5
+}
+
+post {
+  url: {{BaseUrl}}/api/dev/content
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "type": "service",
+    "name": "Analítica de Datos para el Agro",
+    "category": "agroindustria",
+    "description": "Tableros de producción agrícola con datos abiertos del Huila.",
+    "icon": "bar-chart",
+    "code": "SRV-DATA-05",
+    "hours": 40,
+    "views": 999999
+  }
+}
+
+vars:pre-request {
+  : 
+}
+
+vars:post-response {
+  contentId: res.body.data._id
+}
+
+script:post-response {
+    if (res.status === 201) bru.setVar("contentId", res.body.data._id);
+  
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

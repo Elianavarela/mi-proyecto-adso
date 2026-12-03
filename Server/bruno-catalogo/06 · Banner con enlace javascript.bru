@@ -1,0 +1,23 @@
+meta {
+  name: 06 · Banner con enlace javascript
+  type: http
+  seq: 6
+}
+
+post {
+  url: {{BaseUrl}}/api/dev/content
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "type": "banner",
+    "title": "Banner malicioso",
+    "ctaUrl": "javascript:alert(document.cookie)"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

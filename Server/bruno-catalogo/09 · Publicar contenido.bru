@@ -1,0 +1,15 @@
+meta {
+  name: 09 · Publicar contenido
+  type: http
+  seq: 9
+}
+
+patch {
+  url: {{BaseUrl}}/api/dev/content/{{contentId}}
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

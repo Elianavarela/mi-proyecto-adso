@@ -1,0 +1,16 @@
+meta {
+  name: 12 · Eliminar de nuevo
+  type: http
+  seq: 12
+}
+
+delete {
+  url: {{BaseUrl}}/api/dev/content/{{contentId}}
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

@@ -1,0 +1,19 @@
+meta {
+  name: 08 · Listado admin de borradores
+  type: http
+  seq: 8
+}
+
+get {
+  url: {{BaseUrl}}/api/dev/content?active=false
+  body: none
+  auth: inherit
+}
+
+params:query {
+  active: false
+}
+
+settings {
+  encodeUrl: true
+}
