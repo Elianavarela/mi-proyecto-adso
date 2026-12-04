@@ -1,0 +1,22 @@
+meta {
+  name: 03 · Correo inválido
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{BaseUrl}}/api/auth/register
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "email": "laura-sin-arroba",
+    "password": "Clave2026segura"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

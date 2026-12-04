@@ -1,0 +1,22 @@
+meta {
+  name: 02 · Mismo correo otra vez
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{BaseUrl}}/api/auth/register
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "email": "laura.s11@example.com",
+    "password": "OtraClave2026"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

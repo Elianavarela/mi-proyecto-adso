@@ -1,0 +1,24 @@
+meta {
+  name: 07 · Intento de registrarse como admin
+  type: http
+  seq: 7
+}
+
+post {
+  url: {{BaseUrl}}/api/auth/register
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "email": "intruso.s11@example.com",
+    "password": "Clave2026segura",
+    "role": "admin",
+    "is_verified": true
+  }
+}
+
+settings {
+  encodeUrl: true
+}

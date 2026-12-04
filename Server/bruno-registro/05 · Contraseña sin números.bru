@@ -1,0 +1,22 @@
+meta {
+  name: 05 · Contraseña sin números
+  type: http
+  seq: 5
+}
+
+post {
+  url: {{BaseUrl}}/api/auth/register
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "email": "letras.s11@example.com",
+    "password": "solamenteletras"
+  }
+}
+
+settings {
+  encodeUrl: true
+}

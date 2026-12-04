@@ -1,0 +1,24 @@
+meta {
+  name: 08 · Objeto en lugar de texto
+  type: http
+  seq: 8
+}
+
+post {
+  url: {{BaseUrl}}/api/auth/register
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "email": "operador.s11@example.com",
+    "password": {
+      "$gt": ""
+    }
+  }
+}
+
+settings {
+  encodeUrl: true
+}
