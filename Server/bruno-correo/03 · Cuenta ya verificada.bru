@@ -1,0 +1,22 @@
+meta {
+  name: 03 · Cuenta ya verificada
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/api/auth/register
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "email": "delivered+verificada.s12@resend.dev",
+    "password": "IntentoDeTercero2026"
+  }
+}
+
+settings {
+  encodeUrl: true
+}
